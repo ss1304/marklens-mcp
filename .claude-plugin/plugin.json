@@ -5,5 +5,7 @@
   "author": { "name": "Purusartha Works Private Limited", "url": "https://marklens.ai" },
   "homepage": "https://marklens.ai/ai-connector",
   "repository": "https://github.com/ss1304/marklens-mcp",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://marklens.ai/privacy",
   "license": "MIT"
 }

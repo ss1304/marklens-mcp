@@ -1,5 +1,6 @@
 {
   "name": "marklens",
+  "description": "MarkLens setup for Claude Code: look up the records businesses publish about themselves.",
   "owner": { "name": "Purusartha Works Private Limited" },
   "plugins": [
     { "name": "marklens", "source": "./", "description": "Look up the records businesses publish about themselves: profile, prices and answers." }
