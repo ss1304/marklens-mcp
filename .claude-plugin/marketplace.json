@@ -1,0 +1,7 @@
+{
+  "name": "marklens",
+  "owner": { "name": "Purusartha Works Private Limited" },
+  "plugins": [
+    { "name": "marklens", "source": "./", "description": "Look up the records businesses publish about themselves: profile, prices and answers." }
+  ]
+}

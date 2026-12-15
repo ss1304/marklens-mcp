@@ -1,0 +1,10 @@
+{
+  "name": "marklens",
+  "version": "1.0.0",
+  "description": "Look up the records businesses publish about themselves: profile, prices and answers.",
+  "author": { "name": "Purusartha Works Private Limited" },
+  "homepage": "https://marklens.ai/ai-connector",
+  "repository": "https://github.com/ss1304/marklens-mcp",
+  "license": "MIT",
+  "mcpServers": "./mcp.json"
+}

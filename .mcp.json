@@ -1,0 +1,1 @@
+{ "mcpServers": { "marklens": { "type": "http", "url": "https://marklens.ai/api/mcp" } } }

@@ -1,0 +1,6 @@
+{
+  "name": "marklens",
+  "version": "1.0.0",
+  "description": "Look up the records businesses publish about themselves: profile, prices and answers.",
+  "mcpServers": { "marklens": { "httpUrl": "https://marklens.ai/api/mcp" } }
+}
