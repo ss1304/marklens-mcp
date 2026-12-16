@@ -6,6 +6,5 @@
   "version": "1.0.0",
   "websiteUrl": "https://marklens.ai/ai-connector",
   "repository": { "url": "https://github.com/ss1304/marklens-mcp", "source": "github", "id": "1497699858" },
-  "icons": [{ "src": "https://marklens.ai/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
   "remotes": [{ "type": "streamable-http", "url": "https://marklens.ai/api/mcp" }]
 }
