@@ -1,11 +1,25 @@
 {
   "name": "marklens",
-  "version": "1.0.0",
+  "displayName": "MarkLens",
+  "version": "1.0.1",
   "description": "Look up the records businesses publish about themselves: profile, prices and answers.",
-  "author": { "name": "Purusartha Works Private Limited", "url": "https://marklens.ai" },
+  "author": {
+    "name": "Purusartha Works Private Limited",
+    "url": "https://marklens.ai"
+  },
   "homepage": "https://marklens.ai/ai-connector",
+  "documentationUrl": "https://marklens.ai/ai-connector",
+  "supportUrl": "https://marklens.ai/contact",
   "repository": "https://github.com/ss1304/marklens-mcp",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://marklens.ai/privacy",
-  "license": "MIT"
+  "termsOfServiceUrl": "https://marklens.ai/terms",
+  "license": "MIT",
+  "keywords": [
+    "business records",
+    "company profile",
+    "published prices",
+    "verification",
+    "mcp"
+  ]
 }
